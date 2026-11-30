@@ -1,0 +1,12 @@
+{
+  "inference_image": "chx-rtnav-qwen:jit-20260911",
+  "inference_image_id": "sha256:7454c569d9314fae5e334325d7c7bf498a517e75de42b5f42c4904f38ede8414",
+  "simulator_image": "agv-vln:milestone1",
+  "model_path": "/ssd/jetson/CHX_docker/VLN/data/qwen",
+  "model_revision": "156edc4bbeb8d1910ee7be9196bafaf1bc052156",
+  "deadline_seconds": 5,
+  "max_logprobs": 49,
+  "setpoint_hz": 10,
+  "movement_speed_mps": 0.25,
+  "movement_lease_seconds": 0.5
+}

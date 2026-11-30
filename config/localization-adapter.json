@@ -1,0 +1,9 @@
+{
+  "name": "localization-epoch-2",
+  "host_path": "/models/localization-adapter",
+  "weights_sha256": "1cd174744f5ba5f7e5f931fffa22ba366520443efa6f299b5e093688cf752c3b",
+  "config_sha256": "6b0670c32fef779f6a7cb10357e8a0424d5abc332db21eca7fc7135914e754ad",
+  "model_revision": "156edc4bbeb8d1910ee7be9196bafaf1bc052156",
+  "rank": 8,
+  "scope": "160x120 guided RGB row and column localization only; action scoring remains base"
+}
